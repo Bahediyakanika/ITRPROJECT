@@ -1,0 +1,49 @@
+ body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 20px;
+    }
+
+    h2 {
+      color: black;
+      font-weight: bold;
+    }
+
+    .accordion-container {
+      max-width: 70%;
+    }
+
+    .accordion-button {
+      color: rgb(0, 0, 83);
+      background-color: transparent;
+      font-weight: bold;
+      justify-content: space-between;
+      padding-right: 1rem;
+    }
+
+    .accordion-button::after {
+      content: '+'; /* Custom plus sign */
+      font-size: 1.2rem;
+      color: rgb(0, 0, 83);
+      background-image: none !important; /* Remove Bootstrap arrow */
+      transform: none !important;
+    }
+
+    .accordion-button:not(.collapsed)::after {
+      content: '−'; /* Replace + with − on expand */
+    }
+
+    .accordion-button:not(.collapsed) {
+      background-color: #f8f9fa;
+      box-shadow: none;
+    }
+
+    .accordion-body {
+      color: black;
+    }
+
+    .section-heading {
+      margin-top: 40px;
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: black;
+    }

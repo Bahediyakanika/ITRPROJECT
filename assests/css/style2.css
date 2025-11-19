@@ -1,0 +1,101 @@
+body {
+  margin: 0;
+  background-color: #f5f7fa;
+  justify-content: center;
+  height: 100vh;
+  align-items: center;
+}
+
+.navbar .nav-link {
+  font-weight: 500;
+  color: #000000;
+}
+
+.navbar .nav-link:hover {
+  color: #1e3a8a;
+}
+
+.text-primay{
+    color: #1e3a8a;
+}
+
+header{
+    color: rgb(0,0,86);
+    background-color: #fff;
+    padding: 40px;
+    text-align: center;
+    width: 100%;
+}
+
+.logo{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 1px;
+    text-align: center;
+}
+
+.logo-img{
+    width: 140px;
+}
+.logo p{
+    color: #1d0867;
+    font-size: 20px;
+}
+.help-desk{
+    width: 420px;
+    height: 240px;
+    background-color: #fff;
+    padding: 40px;
+    margin: 30px;
+    color:rgb(9, 9, 83) ;
+}
+.mail{
+    display: flex;
+   font-size: 25px; 
+}
+.phone{
+    display: flex;
+    font-size: 25px;
+}
+.bvch{
+    font-size: 56px;
+}
+
+body {
+      font-family: 'Segoe UI', sans-serif;
+      padding: 40px;
+    }
+    .contact-section {
+      text-align: left;
+    }
+    .contact-icon {
+      font-size: 2rem;
+      margin-bottom: 15px;
+    }
+    .contact-block {
+      padding: 20px;
+    }
+    .contact-link {
+      color: rgb(0, 0, 83);
+      font-weight: 500;
+      text-decoration: none;
+      display: inline-block;
+      margin-top: 10px;
+    }
+    .contact-link:hover {
+      text-decoration: none;
+    }
+    .section-title {
+      font-size: 2.5rem;
+      font-weight: 600;
+    }
+    .section-subtitle {
+      font-size: 2.5rem;
+      font-style: italic;
+    }
+    .icon {
+      font-size: 30px;
+      margin-bottom: 15px;
+    }
